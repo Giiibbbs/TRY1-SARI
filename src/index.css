@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  /* Base neutrals — warm "manila paper" tone instead of cold gray */
+  --color-paper-50: #fbf9f4;
+  --color-paper-100: #f5f0e6;
+  --color-paper-200: #ece3d2;
+  --color-paper-300: #ddcfb4;
+  --color-paper-400: #c2ac86;
+  --color-paper-500: #a48a63;
+  --color-paper-600: #82694a;
+  --color-paper-700: #63503b;
+  --color-paper-800: #453830;
+  --color-paper-900: #2b2420;
+  --color-paper-950: #18140f;
+
+  /* Brand accent — sari-sari signage orange/red (annatto / atsuete) */
+  --color-brand-50: #fff4ed;
+  --color-brand-100: #ffe6d5;
+  --color-brand-200: #ffc9a8;
+  --color-brand-300: #ffa370;
+  --color-brand-400: #fd7b3d;
+  --color-brand-500: #f5591a;
+  --color-brand-600: #e13f10;
+  --color-brand-700: #ba2d0f;
+  --color-brand-800: #942514;
+  --color-brand-900: #782214;
+  --color-brand-950: #410e08;
+
+  /* Secondary accent — sampaguita/banana-leaf green for positive/growth */
+  --color-leaf-50: #f2faf1;
+  --color-leaf-100: #e0f3dd;
+  --color-leaf-200: #c2e6bc;
+  --color-leaf-300: #97d28d;
+  --color-leaf-400: #67b459;
+  --color-leaf-500: #45983a;
+  --color-leaf-600: #337a2b;
+  --color-leaf-700: #2a6124;
+  --color-leaf-800: #244d20;
+  --color-leaf-900: #1f401d;
+
+  /* Status colors */
+  --color-good: #2f9e44;
+  --color-watch: #d9a404;
+  --color-overdue: #e8590c;
+  --color-risk: #c92a2a;
+
+  --font-sans: 'Inter', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(43, 36, 32, 0.06), 0 1px 3px rgba(43, 36, 32, 0.08);
+  --shadow-popover: 0 8px 24px rgba(43, 36, 32, 0.16), 0 2px 6px rgba(43, 36, 32, 0.08);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+body {
+  background-color: var(--color-paper-100);
+  color: var(--color-paper-900);
+  font-feature-settings: "tnum" 1, "cv02" 1;
+}
+
+* {
+  border-color: var(--color-paper-200);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-paper-300);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-paper-400);
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}

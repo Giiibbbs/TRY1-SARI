@@ -1,0 +1,55 @@
+﻿import type { Store } from '@/types/domain';
+
+/** Store accounts as seen by the System Admin. The active demo store is the first entry. */
+export const MOCK_STORES: Store[] = [
+  {
+    id: 'store_demo',
+    name: "Aling Tess Sari-Sari Store",
+    ownerName: 'Teresita Santos',
+    contactNumber: '0917 234 5566',
+    address: 'Purok 3, Brgy. San Isidro, Cabuyao, Laguna',
+    status: 'active',
+    createdAt: '2025-11-02T08:00:00.000Z',
+    staffCount: 2,
+  },
+  {
+    id: 'store_2',
+    name: 'Mercado Mini Store',
+    ownerName: 'Ramon Mercado',
+    contactNumber: '0918 555 2211',
+    address: 'Purok 7, Brgy. Poblacion, Sta. Rosa, Laguna',
+    status: 'active',
+    createdAt: '2025-09-18T08:00:00.000Z',
+    staffCount: 1,
+  },
+  {
+    id: 'store_3',
+    name: 'Dela Cruz Variety Store',
+    ownerName: 'Fe Dela Cruz',
+    contactNumber: '0919 888 3344',
+    address: 'Blk 4 Lot 12, Brgy. Malitlit, Sta. Rosa, Laguna',
+    status: 'active',
+    createdAt: '2025-06-30T08:00:00.000Z',
+    staffCount: 3,
+  },
+  {
+    id: 'store_4',
+    name: '2Js Sari-Sari',
+    ownerName: 'Jonalyn Reyes',
+    contactNumber: '0920 111 7788',
+    address: 'Purok 1, Brgy. Banlic, Cabuyao, Laguna',
+    status: 'inactive',
+    createdAt: '2025-03-14T08:00:00.000Z',
+    staffCount: 1,
+  },
+  {
+    id: 'store_5',
+    name: 'Kuya Bok Store',
+    ownerName: 'Roberto Lim',
+    contactNumber: '0921 222 9900',
+    address: 'Purok 9, Brgy. Diezmo, Cabuyao, Laguna',
+    status: 'active',
+    createdAt: '2026-01-20T08:00:00.000Z',
+    staffCount: 0,
+  },
+];
